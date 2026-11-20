@@ -46,14 +46,55 @@
 #         sum += i
 # print(sum)
 
-numbers = [10, 20, 30, 40, 50]
-largest = float("-inf")
-second_largest = float("-inf")
-for i in numbers:
-    if i > largest:
-        second_largest = largest
-        largest = i
-    elif i < largest and i > second_largest:
-        second_largest = i
+# numbers = [10, 20, 30, 40, 50]
+# largest = float("-inf")
+# second_largest = float("-inf")
+# for i in numbers:
+#     if i > largest:
+#         second_largest = largest
+#         largest = i
+#     elif i < largest and i > second_largest:
+#         second_largest = i
 
-print(second_largest)
+# print(second_largest)
+
+
+# numbers = [10, 20, 30, 40]
+
+# # numbers.insert(2,90)
+# # print(numbers)
+
+# position = 3
+# value = 56
+# numbers.append(0)
+# for i in range(len(numbers)-1, position, -1):
+#     numbers[i] = numbers[i-1]
+
+# numbers[position] = value
+# print(numbers)
+
+
+# numbers = [10, 20, 30, 40, 50, 0]
+
+# for i in range(len(numbers),)
+
+
+# numbers = [10, 20, 30, 40, 50, 0]
+
+# position = 2
+# value = 25
+
+# for i in range(len(numbers)-1, position, -1):
+#     numbers[i] = numbers[i-1]
+
+# numbers[position] = value
+# print(numbers)
+
+numbers = [10, 20, 30, 40, 50, 0]
+
+position = 2
+
+for i in range(position, len(numbers)-1):
+    numbers[i] = numbers[i +1]
+numbers[:-1]
+print(numbers)
